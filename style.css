@@ -3,4 +3,7 @@ color: blue;
 background-color: skyblue;
 border-radius: 10px;
 font-size: 70px;
+display: inline-block;
+padding-right: 10px;
+padding-bottom: 5px;
 }
