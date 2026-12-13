@@ -1,9 +1,4 @@
-body {
-    background: black !important;
-}
-
 #H {
-    background: yellow !important;
-    color: red !important;
-    font-size: 40px !important;
+background-color: skyblue;
+border-radius: 15px;
 }
