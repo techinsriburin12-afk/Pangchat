@@ -11,7 +11,7 @@ padding-bottom: 5px;
 #img_in_h1 {
 position: relative;
 bottom: -10px;
-left: -20px;
+right: -20px;
 }
 body {
 background-color: E2D875;
